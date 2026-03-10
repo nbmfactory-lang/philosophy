@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Philosophy Quiz</title>
+</head>
+
+<body>
+
+<h1>Philosophy Quiz</h1>
+
+<p id="question"></p>
+
+<button onclick="showAnswer()">答えを見る</button>
+
+<p id="answer"></p>
+
+<script>
+
+const data = [
+{q:"Socrates",a:"無知の知"},
+{q:"Plato",a:"イデア論"},
+{q:"Aristotle",a:"中庸"}
+]
+
+let i = 0
+
+document.getElementById("question").innerText = data[i].q
+
+function showAnswer(){
+document.getElementById("answer").innerText = data[i].a
+}
+
+</script>
+
+</body>
+</html>
